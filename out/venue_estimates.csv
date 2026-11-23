@@ -1,0 +1,5 @@
+venue,point_certified_mid,structural_lo,structural_hi,feasible_lo,feasible_hi,certified_calibrated_mid,unknown_eligibility_uplift,sampling_halfwidth,teamx_uplift_range,lost_floor,lost_upper_max,non_estimable,rescan_persons_removed,se
+A,1359.7,1322.0,1396.1,1202.7,1515.4,1359.7,345.3,119.3,79.6,26.0,20.5,,127,59.7
+B,1400.6,1361.8,1454.9,1246.9,1569.8,1400.6,377.1,114.9,81.8,3.0,14.2,B04110,136,57.4
+C,1122.9,1122.9,1122.9,979.0,1266.9,1122.9,300.4,144.0,0.0,0,0.0,,116,72.0
+D,1088.8,1088.8,1088.8,990.8,1186.8,1088.8,280.3,98.0,0.0,0,0.0,,104,49.0

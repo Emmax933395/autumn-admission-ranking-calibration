@@ -1,0 +1,190 @@
+{
+  "as_of": "2026-11-28",
+  "input_digest": "afa3f9be80778713",
+  "common_scope": {
+    "scope": "core",
+    "frames": 376,
+    "rule": "core 口径内各馆同日同整点同门区均在营业的窗;closed 整槽剔除"
+  },
+  "uncertainty": {
+    "sampling_halfwidth_k": 2.0,
+    "shared_source": "team-X",
+    "shared_ratio_range": [
+      0.82,
+      0.91
+    ],
+    "review": "SR2"
+  },
+  "venues": {
+    "A": {
+      "point": 1359.7,
+      "structural_interval": [
+        1322.0,
+        1396.1
+      ],
+      "interval_with_sampling": [
+        1202.7,
+        1515.4
+      ],
+      "unknown_eligibility_uplift": 345.3,
+      "se": 59.7,
+      "rescan_persons_removed": 127,
+      "lost_components": [
+        {
+          "frame": "A04110",
+          "floor": 26.0,
+          "confirmed": 26,
+          "pending": null,
+          "non_estimable": false
+        }
+      ],
+      "non_estimable_scan": 0
+    },
+    "B": {
+      "point": 1400.6,
+      "structural_interval": [
+        1361.8,
+        1454.9
+      ],
+      "interval_with_sampling": [
+        1246.9,
+        1569.8
+      ],
+      "unknown_eligibility_uplift": 377.1,
+      "se": 57.4,
+      "rescan_persons_removed": 136,
+      "lost_components": [
+        {
+          "frame": "B04110",
+          "floor": 3.0,
+          "confirmed": null,
+          "pending": 19,
+          "non_estimable": true
+        }
+      ],
+      "non_estimable_scan": 0
+    },
+    "C": {
+      "point": 1122.9,
+      "structural_interval": [
+        1122.9,
+        1122.9
+      ],
+      "interval_with_sampling": [
+        979.0,
+        1266.9
+      ],
+      "unknown_eligibility_uplift": 300.4,
+      "se": 72.0,
+      "rescan_persons_removed": 116,
+      "lost_components": [],
+      "non_estimable_scan": 0
+    },
+    "D": {
+      "point": 1088.8,
+      "structural_interval": [
+        1088.8,
+        1088.8
+      ],
+      "interval_with_sampling": [
+        990.8,
+        1186.8
+      ],
+      "unknown_eligibility_uplift": 280.3,
+      "se": 49.0,
+      "rescan_persons_removed": 104,
+      "lost_components": [],
+      "non_estimable_scan": 0
+    }
+  },
+  "ranks": [
+    {
+      "venue": "A",
+      "point_rank": 2,
+      "rank_range": [
+        1,
+        2
+      ],
+      "definite": false
+    },
+    {
+      "venue": "B",
+      "point_rank": 1,
+      "rank_range": [
+        1,
+        2
+      ],
+      "definite": false
+    },
+    {
+      "venue": "C",
+      "point_rank": 3,
+      "rank_range": [
+        3,
+        4
+      ],
+      "definite": false
+    },
+    {
+      "venue": "D",
+      "point_rank": 4,
+      "rank_range": [
+        3,
+        4
+      ],
+      "definite": false
+    }
+  ],
+  "pairwise_stable": "4/6",
+  "caveats": [
+    "lost 窗 B04110 无 confirmed 补录,不可估范围单列(故障复点下限 3,pending 补录 19)"
+  ],
+  "verification": {
+    "edition": "ED1",
+    "determinable": false,
+    "action": "correct",
+    "reasons": [
+      "点估计顺序与原榜单相反:B(点估计第 1)应在 A(点估计第 2)之前",
+      "原名次在可行范围内但不可唯一确定: A(原1,可行1-2), B(原2,可行1-2), C(原3,可行3-4), D(原4,可行3-4)",
+      "两两比较仅 4/6 对稳定"
+    ],
+    "checks": [
+      {
+        "venue": "A",
+        "announced": 1,
+        "feasible": [
+          1,
+          2
+        ],
+        "verdict": "within-range"
+      },
+      {
+        "venue": "B",
+        "announced": 2,
+        "feasible": [
+          1,
+          2
+        ],
+        "verdict": "within-range"
+      },
+      {
+        "venue": "C",
+        "announced": 3,
+        "feasible": [
+          3,
+          4
+        ],
+        "verdict": "within-range"
+      },
+      {
+        "venue": "D",
+        "announced": 4,
+        "feasible": [
+          3,
+          4
+        ],
+        "verdict": "within-range"
+      }
+    ]
+  }
+}
